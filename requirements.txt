@@ -1,0 +1,7 @@
+streamlit
+requests
+textblob
+plotly
+nltk
+newspaper3k
+lxml[html_clean]
